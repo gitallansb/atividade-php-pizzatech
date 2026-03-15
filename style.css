@@ -1,0 +1,93 @@
+:root {
+    --padding-padrao: 2rem;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+form {
+    background-color: #FFF;
+    padding: var(--padding-padrao);
+    border-radius: 8px;
+    max-width: 400px;
+    margin-left: auto;
+}
+
+form>div {
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+form>div+div {
+    margin-top: 0.5rem;
+}
+
+form>div>input {
+    padding: 4px;
+    border: #ccc 1px solid;
+    border-radius: 4px;
+}
+
+form>div>select {
+    padding: 4px;
+    border: #ccc 1px solid;
+    border-radius: 4px;
+}
+
+h2 {
+    margin: 1rem 0;
+    color: #f54927;
+}
+
+body {
+    background: url('./img/bg.jpg');
+    background-size: cover;
+    padding: 2rem;
+    height: 100vh;
+    box-sizing: border-box;
+    font-family: "Roboto", sans-serif;
+}
+
+form>div>label {
+    font-weight: 600;
+}
+
+button {
+    width: 100%;
+    border: none;
+    color: #FFF;
+    font-size: 1rem;
+    border-radius: 8px;
+    font-weight: bold;
+    background-color: #f54927;
+    text-align: center;
+    padding: 0.5rem;
+    margin-top: 1rem;
+}
+
+.bebidas div input,
+.bordas div input {
+    margin-right: 4px;
+}
+
+.checkout {
+    margin-top: 20px;
+    padding: var(--padding-padrao);
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: #f9f9f9;
+    max-width: 400px;
+    margin-left: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.checkout .total {
+    font-size: 1.2em;
+    color: #2a7e2a;
+}
